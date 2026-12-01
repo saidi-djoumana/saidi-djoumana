@@ -29,7 +29,7 @@ Bachelor's graduation project designed to facilitate internship management and u
 
 - Front-end development and back-end integration
 - Technologies: Vue.js, Laravel, MySQL
-- [View repository](https://github.com/saidi-djoumana/stag-io-frontend-vercel)
+- [View repository](https://github.com/saidi-djoumana/stag-io-internship-platform)
 
 ### Scientific Events Management Platform
 
